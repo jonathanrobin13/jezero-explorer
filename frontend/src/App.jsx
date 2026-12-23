@@ -30,7 +30,17 @@ function Intro() {
         <p className="expedition-eyebrow"><span /> Mars / Jezero Crater</p>
         <h1>JEZERO<br /><span>EXPLORER</span></h1>
         <p className="expedition-copy">Explore the traces of an ancient river. Plan a Marswalk across real Martian terrain.</p>
+        <div className="expedition-actions">
+        <a href="#mission" className="simulation-launch">
+          <span className="simulation-launch-icon" aria-hidden="true">▶</span>
+          <span className="simulation-launch-copy">
+            <strong>Launch Mars Simulation</strong>
+            <span>Step onto Jezero. Explore on foot or drive a buggy.</span>
+          </span>
+          <span className="simulation-launch-arrow" aria-hidden="true">→</span>
+        </a>
         <a href="#map" className="expedition-cta frosted">Open Mars Map <span aria-hidden="true">↗</span></a>
+        </div>
       </div>
       <footer className="expedition-footer">
         <span>NASA Space Apps Challenge project</span>

@@ -165,6 +165,35 @@
   border-radius: 1.05rem;
 }
 .survey-home { width: fit-content; border-radius: .4rem; font-size: .78rem; }
+.simulation-launch {
+  max-width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  min-height: 4.5rem;
+  padding: .75rem 1.25rem;
+  border: 1px solid #ffe2a8;
+  border-radius: .8rem;
+  background: linear-gradient(115deg, #ffe4af, #ffbd76);
+  color: #29170e;
+  box-shadow: 0 4px 22px #ffb36b35, inset 0 1px 0 #fff4dc;
+}
+.simulation-launch-icon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 2.65rem;
+  height: 2.65rem;
+  border-radius: 50%;
+  background: #29170e;
+  color: #ffe4af;
+}
+.simulation-launch-copy { display: grid; gap: .15rem; }
+.simulation-launch-copy strong { font-size: clamp(1rem, 2vw, 1.3rem); font-weight: 850; line-height: 1.25; }
+.simulation-launch-copy > span { font-size: .8rem; line-height: 1.4; }
+.simulation-launch-arrow { margin-left: auto; font-size: 1.75rem; }
+.simulation-launch:hover { background: #ffebc5; }
+.simulation-launch:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
 .survey-home .crater-emblem { width: 1.5rem; height: 1.5rem; }
 .survey-home .crater-emblem::after { inset: 6px; }
 .survey-modes {
@@ -385,6 +414,9 @@
   .expedition-footer { gap: .7rem; font-size: .6rem; }
   .survey-workspace { --inset: .6rem; }
   .survey-toolbar { padding: .29rem .33rem; gap: .25rem; border-radius: .8rem; }
+  .simulation-launch { width: 100%; min-height: 4.25rem; padding: .65rem .75rem; gap: .65rem; }
+  .simulation-launch-icon { width: 2.2rem; height: 2.2rem; }
+  .simulation-launch-copy > span { font-size: .7rem; }
   .survey-modes { justify-self: stretch; }
   .survey-modes button { font-size: .74rem; padding-inline: .49rem; }
   .survey-references { font-size: .68rem; padding-inline: .24rem; }
@@ -412,3 +444,6 @@
   .expedition-brand { gap: .42rem; }
   .expedition-copy { max-width: 17rem; }
 }
+
+.expedition-actions { display: flex; flex-wrap: wrap; align-items: stretch; gap: 1rem; margin-top: 1.5rem; }
+.expedition-actions .expedition-cta { margin-top: 0; }
